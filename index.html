@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111111">
+    <title>Albums — The Weeknd</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="js/home.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html">THE WEEKND<span> / ARCHIVE</span></a>
+      <a class="header-link" href="login.html">ADMIN LOGIN <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">A DISCOGRAPHY</p>
+        <h1>Every era.<br><span>One after another.</span></h1>
+        <p class="hero-copy">A collection of albums, mixtapes, and moments from The Weeknd.</p>
+      </section>
+
+      <section class="catalog" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE COLLECTION</p>
+            <h2 id="catalog-title">Albums</h2>
+          </div>
+          <p id="album-count" class="muted"></p>
+        </div>
+        <p id="page-status" class="notice" role="status">Loading the collection…</p>
+        <div id="album-grid" class="album-grid"></div>
+      </section>
+
+      <section class="catalog featured-artists" aria-labelledby="artist-features-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE COLLABORATORS</p>
+            <h2 id="artist-features-title">Featured Artists</h2>
+          </div>
+          <p id="artist-feature-count" class="muted"></p>
+        </div>
+        <p id="artist-feature-status" class="notice" role="status">Loading featured artists…</p>
+        <div id="artist-feature-grid" class="artist-grid"></div>
+      </section>
+    </main>
+
+    <dialog id="album-dialog" class="album-dialog" aria-labelledby="album-dialog-title">
+      <div class="album-dialog-frame">
+        <button id="close-album-dialog" class="dialog-close" type="button" aria-label="Close album details">×</button>
+        <div id="album-detail-content"></div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <span>THE WEEKND — DISCOGRAPHY</span>
+      <span>XOTWOD</span>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111111">
+    <title>Admin Dashboard — The Weeknd</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="js/admin.js"></script>
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <a class="wordmark" href="index.html">THE WEEKND<span> / ARCHIVE</span></a>
+      <div class="header-actions">
+        <a class="header-link" href="index.html">VIEW SITE <span aria-hidden="true">↗</span></a>
+        <button id="sign-out-button" class="text-button" type="button" hidden>Sign out</button>
+      </div>
+    </header>
+
+    <main class="admin-main">
+      <section id="signed-out-message" class="notice" hidden>
+        <p>You need to sign in to access the dashboard.</p>
+        <a class="button button-primary" href="login.html">Go to login <span aria-hidden="true">→</span></a>
+      </section>
+
+      <div id="dashboard" hidden>
+        <section class="dashboard-heading">
+          <div>
+            <p class="eyebrow">CONTROL ROOM</p>
+            <h1>Discography<br><span>management.</span></h1>
+          </div>
+          <p class="muted dashboard-intro">Manage albums, songs, and artist features shown in the public archive.</p>
+        </section>
+
+        <div id="admin-status" class="notice" role="status" aria-live="polite" hidden></div>
+
+        <section id="starter-section" class="starter-panel" hidden>
+          <div>
+            <p class="eyebrow">GET STARTED</p>
+            <h2>Start with the essentials.</h2>
+            <p class="muted">Add the 10 requested album entries to your database. You can edit details and paste image URLs afterward.</p>
+          </div>
+          <button id="seed-albums-button" class="button button-secondary" type="button">Add starter albums <span aria-hidden="true">→</span></button>
+        </section>
+
+        <nav class="tabs" aria-label="Manage content">
+          <button class="tab-button is-active" data-entity="albums" type="button" aria-selected="true">Albums <span id="albums-total">0</span></button>
+          <button class="tab-button" data-entity="songs" type="button" aria-selected="false">Songs <span id="songs-total">0</span></button>
+          <button class="tab-button" data-entity="artists" type="button" aria-selected="false">Artist Features <span id="artist-features-total">0</span></button>
+        </nav>
+
+        <section class="manager" aria-live="polite">
+          <div class="manager-heading">
+            <div>
+              <p id="manager-eyebrow" class="eyebrow">YOUR CATALOG</p>
+              <h2 id="manager-title">Albums</h2>
+            </div>
+            <button id="add-record-button" class="button button-primary" type="button">Add album <span aria-hidden="true">+</span></button>
+          </div>
+
+          <div id="record-form-panel" class="record-form-panel" hidden>
+            <div class="form-panel-heading">
+              <h3 id="record-form-title">Add album</h3>
+              <button id="cancel-form-button" class="text-button" type="button">Cancel</button>
+            </div>
+            <form id="record-form" class="record-form"></form>
+          </div>
+
+          <p id="manager-empty" class="empty-state" hidden>No records yet. Add your first entry to get started.</p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead id="table-head"></thead>
+              <tbody id="table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <span>THE WEEKND — DISCOGRAPHY</span>
+      <span>ADMIN DASHBOARD</span>
+    </footer>
+  </body>
+</html>
